@@ -1,0 +1,19 @@
+fastapi==0.115.9
+uvicorn[standard]==0.34.2
+pydantic-settings==2.8.1
+chromadb==1.0.12
+google-genai==1.16.1
+google-cloud-bigquery==3.33.0
+google-cloud-dlp==3.27.0
+psycopg[binary]==3.2.7
+SQLAlchemy==2.0.41
+pgvector==0.4.1
+langchain==0.3.17
+langchain-core==0.3.34
+langchain-google-genai==2.0.9
+langchain-google-vertexai==2.0.12
+# Silo connector dependencies
+requests>=2.31
+google-api-python-client>=2.130
+google-auth-oauthlib>=1.2
+
